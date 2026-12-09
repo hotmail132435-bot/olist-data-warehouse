@@ -116,3 +116,15 @@ Mở `sql/analytics.sql` và chạy trong DBeaver hoặc psql.
 
 ## Nguồn dữ liệu
 Olist Brazilian E-Commerce Public Dataset (Kaggle).
+## Transform bằng dbt
+Phần biến đổi staging → star schema cũng có phiên bản dbt trong `dbt_olist/`, kèm kiểm thử dữ liệu.
+
+```bash
+cd dbt_olist
+$env:DBT_PASSWORD = "<mật khẩu trong .env>"   # PowerShell
+dbt run
+dbt test
+dbt docs generate && dbt docs serve
+```
+
+![dbt lineage](docs/dbt_lineage.png)
