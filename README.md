@@ -107,6 +107,14 @@ Mở `sql/analytics.sql` và chạy trong DBeaver hoặc psql.
 └── docs/                   # ảnh kết quả
 ```
 
+DAG `olist_pipeline` chạy hằng ngày: nạp staging → `dbt run` → `dbt test`.
+
+```bash
+docker compose up -d --build
+# mở http://localhost:8080 và bấm Trigger ở DAG olist_pipeline
+```
+
+![Airflow DAG](docs/airflow_dag.png)
 ## Hướng phát triển
 - Điều phối pipeline bằng Apache Airflow
 - Chuyển phần transform sang dbt (có test và tài liệu tự sinh)
