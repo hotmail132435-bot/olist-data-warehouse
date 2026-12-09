@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: staging
+    schema: staging
+    tables:
+      - name: customers
+      - name: products
+      - name: sellers
+      - name: orders
+      - name: order_items
+      - name: product_category_name_translation

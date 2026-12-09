@@ -1,0 +1,12 @@
+olist_dwh:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: dwh
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      dbname: olist_dwh
+      schema: dwh_dbt
+      threads: 4

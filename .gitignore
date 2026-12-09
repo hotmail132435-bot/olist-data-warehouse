@@ -3,3 +3,6 @@ data/raw/
 __pycache__/
 *.pyc
 .venv/
+dbt_olist/target/
+dbt_olist/logs/
+dbt_olist/dbt_packages/
